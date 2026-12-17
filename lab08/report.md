@@ -107,6 +107,8 @@ Guard-ийн үндсэн матрицын 8 кейсээс 5 нь татгал�
 | Server VM node | — | — | Ready; capacity/allocatable 9 CPU, 3477852 Ki (≈3396 MiB) RAM; `kubectl top` 2253m CPU (25%), 1020Mi RAM (30%) |
 | K3s system pods | — | — | CoreDNS 38m/12Mi; local-path 1m/7Mi; metrics-server 105m/19Mi. Startup үеийн хэмжилт. Traefik install job CrashLoopBackOff |
 
+Raspberry Pi-ийн одоогийн RAM ашиглалтыг хэмжиж, K3s дээр ажиллуулах програмуудын RAM хэрэгцээг тооцсон. Гэхдээ Pi кластертаа холбогдоогүй учраас K3s Pod-уудыг Pi дээр ажиллуулж бодитоор туршиж чадаагүй.
+
 ### Хүснэгт 8.8 — HPA-ийн requests тооцоо
 
 | edge-agent хувь N | Requests нийлбэр Mi (32 + 96N) | K3s төлөв | RSS / Pi available |
